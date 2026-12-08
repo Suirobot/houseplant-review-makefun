@@ -9,11 +9,14 @@ import { dirname } from "node:path";
 
 const OUT = "/output/entry.txt";
 
-// The review, beat by beat: the name the caretaker chose first —
-// the tender detail — then the watering record that reinterprets
-// it, landing on the verdict in the last word.
+// The review, beat by beat: the star rating first, so the line
+// reads as a review before it reads as a sentence — then the name
+// the caretaker chose, the tender detail — then the watering
+// record that reinterprets it, landing on the verdict in the
+// last word.
 const PARTS = [
-  "He named me Hope,",
+  "★☆☆☆☆.",
+  "He named me Hope —",
   "which, given the watering schedule,",
   "feels less like affection and more like a diagnosis.",
 ];
